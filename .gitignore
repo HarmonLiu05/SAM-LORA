@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+
+# Local data, weights, and outputs
+data/
+checkpoint/
+checkpoints/
+output/
+*.pth
+*.safetensors
+README.assets/
+*.gif
+*.jpg
+*.jpeg
+*.png
+
+# Environments
+.venv/
+venv/
+env/
+conda-meta/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
